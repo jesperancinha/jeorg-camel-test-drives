@@ -18,10 +18,10 @@
         <java.version>11</java.version>
         <maven.compiler.source>${java.version}</maven.compiler.source>
         <maven.compiler.target>${java.version}</maven.compiler.target>
-        <maven.compiler.plugin>3.14.1</maven.compiler.plugin>
-        <maven-resources-plugin.version>3.4.0</maven-resources-plugin.version>
+        <maven.compiler.plugin>3.16.0</maven.compiler.plugin>
+        <maven-resources-plugin.version>3.5.0</maven-resources-plugin.version>
         <maven-war-plugin.version>3.5.1</maven-war-plugin.version>
-        <maven-jar-plugin.version>3.5.0</maven-jar-plugin.version>
+        <maven-jar-plugin.version>3.5.1</maven-jar-plugin.version>
         <kotlin.version>2.5.0</kotlin.version>
         <springmockk.version>5.0.1</springmockk.version>
 
@@ -37,7 +37,7 @@
         <hamcrest-all.version>1.3</hamcrest-all.version>
         <guava.version>33.7.2-jre</guava.version>
         <servlet-api.version>2.4-20040521</servlet-api.version>
-        <jacoco-maven-plugin.version>0.8.14</jacoco-maven-plugin.version>
+        <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
         <coveralls-maven-plugin.version>4.3.0</coveralls-maven-plugin.version>
         <jaxb-api.version>2.3.1</jaxb-api.version>
         <omni-coveragereporter-maven-plugin.version>0.4.5</omni-coveragereporter-maven-plugin.version>
@@ -45,7 +45,7 @@
         <kotest-assertions-core-jvm.version>6.0.7</kotest-assertions-core-jvm.version>
         <mockk-jvm.version>1.14.7</mockk-jvm.version>
         <camel-test.version>4.24.0</camel-test.version>
-        <maven-surefire-plugin.version>3.5.4</maven-surefire-plugin.version>
+        <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
     </properties>
 
     <dependencyManagement>
